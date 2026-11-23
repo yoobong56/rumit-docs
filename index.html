@@ -2,53 +2,127 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Duru Labs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duru Labs — 두루랩스</title>
+<meta name="description" content="Duru Labs(두루랩스)는 등산 기록 앱 루밋(Rumit)을 만드는 회사입니다. Duru Labs builds Rumit, a hiking tracker app.">
+<link rel="icon" href="img/rumit-icon.png">
 <style>
-  :root { color-scheme: light dark; }
-  body{max-width:760px;margin:0 auto;padding:80px 20px 100px;
-       font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif;
-       color:#1c1c1e;background:#fff;word-break:keep-all}
-  @media (prefers-color-scheme:dark){body{color:#e8e8ea;background:#111}}
-  .word{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8e;margin:0 0 10px}
-  h1{font-size:34px;margin:0 0 18px;letter-spacing:-.02em}
-  p.lead{font-size:18px;color:#444;margin:0 0 40px}
-  @media (prefers-color-scheme:dark){p.lead{color:#bbb}}
-  .app{display:flex;align-items:center;gap:16px;padding:20px;border:1px solid #d8d8dc;border-radius:14px;margin:0 0 40px}
-  @media (prefers-color-scheme:dark){.app{border-color:#3a3a3c}}
-  .app img{width:56px;height:56px;border-radius:14px;display:block}
-  .app .name{font-weight:600;font-size:17px;margin:0 0 2px}
-  .app .desc{color:#8a8a8e;font-size:14px;margin:0}
-  h2{font-size:15px;letter-spacing:.04em;color:#8a8a8e;margin:36px 0 12px;text-transform:uppercase}
-  ul.links{list-style:none;padding:0;margin:0}
-  ul.links li{margin:0 0 10px}
-  a{color:#1f7a4d;text-decoration:none}
-  a:hover{text-decoration:underline}
-  footer{margin-top:60px;color:#8a8a8e;font-size:13px}
+  :root { color-scheme: light dark; --fg:#1c1c1e; --sub:#5b5b60; --mute:#8a8a8e; --line:#e2e2e6; --bg:#fff; --card:#f7f6f1; --green:#1f7a4d; --deep:#1f3d2e; --amber:#e2a23b; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececef; --sub:#b8b8bd; --mute:#8a8a8e; --line:#2e2e31; --bg:#111; --card:#1a1a1c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); word-break:keep-all;
+         font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+  a { color:var(--green); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { font-weight:800; font-size:18px; color:var(--fg); letter-spacing:-.01em; }
+  .brand span { color:var(--amber); }
+  nav a { color:var(--sub); margin-left:20px; font-size:15px; }
+  .hero { padding:80px 0 56px; }
+  .eyebrow { font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); margin:0 0 12px; }
+  h1 { font-size:40px; line-height:1.25; margin:0 0 18px; letter-spacing:-.02em; }
+  .lead { font-size:19px; color:var(--sub); margin:0 0 8px; max-width:640px; }
+  .lead.en { font-size:16px; color:var(--mute); }
+  section { padding:56px 0; border-top:1px solid var(--line); }
+  h2 { font-size:26px; margin:0 0 8px; letter-spacing:-.01em; }
+  .h2en { color:var(--mute); margin:0 0 28px; }
+  .product { display:flex; gap:20px; align-items:center; margin:0 0 32px; }
+  .product img { width:88px; height:88px; border-radius:20px; }
+  .product .name { font-size:22px; font-weight:700; margin:0; }
+  .product .desc { color:var(--sub); margin:4px 0 0; }
+  .stores { display:flex; gap:12px; flex-wrap:wrap; margin:20px 0 0; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:12px; background:var(--deep); color:#fff; font-weight:600; font-size:15px; }
+  .btn:hover { text-decoration:none; opacity:.9; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:var(--card); border-radius:16px; padding:22px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--sub); font-size:15px; }
+  .card .en { color:var(--mute); font-size:13.5px; margin-top:6px; }
+  .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:32px; }
+  .shots img { width:100%; border-radius:22px; border:1px solid var(--line); display:block; }
+  @media (max-width:640px) { h1{font-size:30px} .shots{grid-template-columns:1fr 1fr} .shots img:last-child{display:none} nav a{margin-left:14px} }
+  dl.info { display:grid; grid-template-columns:140px 1fr; gap:10px 16px; margin:0; }
+  dl.info dt { color:var(--mute); } dl.info dd { margin:0; }
+  footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--mute); font-size:14px; }
+  footer a { color:var(--sub); margin-right:16px; }
 </style>
 </head>
 <body>
-
-<p class="word">Duru Labs</p>
-<h1>두루랩스</h1>
-<p class="lead">등산 기록 서비스 <b>루밋(Rumit)</b>을 만듭니다.</p>
-
-<div class="app">
-  <img src="https://yoobong56.github.io/rumit-docs/icon.png" alt="" onerror="this.style.display='none'">
-  <div>
-    <p class="name">루밋 — 등산 기록 공유</p>
-    <p class="desc">산행 경로와 고도를 기록하고, 완등한 산·코스를 모아 보여주는 앱</p>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">Duru Labs<span>.</span></a>
+    <nav>
+      <a href="#product">제품</a>
+      <a href="#about">회사 소개</a>
+      <a href="#contact">문의</a>
+    </nav>
   </div>
-</div>
+</header>
 
-<h2>Links</h2>
-<ul class="links">
-  <li><a href="/privacy.html">개인정보 처리방침</a></li>
-  <li><a href="/support.html">고객지원</a></li>
-  <li><a href="mailto:yoobong56@gmail.com">문의: yoobong56@gmail.com</a></li>
-</ul>
+<main class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Duru Labs · 두루랩스</p>
+    <h1>산을 오르는 모든 순간을<br>기록하고 나누는 서비스를 만듭니다</h1>
+    <p class="lead">두루랩스는 등산 기록 앱 <b>루밋(Rumit)</b>을 만드는 팀입니다. GPS와 기압계로 산행을 정확하게 기록하고, 정상에 닿으면 자동으로 인증해 나만의 산 도감을 채워 갑니다.</p>
+    <p class="lead en">Duru Labs builds Rumit, a hiking tracker that records your route and elevation, automatically certifies summits, and turns every hike into a shareable story.</p>
+  </div>
 
-<footer>&copy; 2026 Duru Labs</footer>
+  <section id="product">
+    <h2>루밋 — 등산 기록 트래커</h2>
+    <p class="h2en">Rumit — Hiking Tracker for iOS and Android</p>
+    <div class="product">
+      <img src="img/rumit-icon.png" alt="루밋 앱 아이콘">
+      <div>
+        <p class="name">루밋 (Rumit)</p>
+        <p class="desc">기록 → 자동 정상 인증 → 도감 → 공유로 이어지는 등산 기록 앱</p>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>정확한 산행 기록</h3><p>경로·거리·누적 상승고도를 화면이 꺼져도 끊김 없이 기록합니다. 기압계로 상승고도를 보정합니다.</p><p class="en">Accurate GPS + barometer tracking, even with the screen off.</p></div>
+      <div class="card"><h3>자동 정상 인증</h3><p>100대 명산을 포함한 전국 산 정상 반경에 들어가면 버튼 없이 자동으로 인증됩니다.</p><p class="en">Automatic summit certification for mountains across Korea.</p></div>
+      <div class="card"><h3>나만의 산 도감</h3><p>완등한 산과 코스가 도감에 도장으로 쌓입니다. 다른 앱 기록(GPX)도 가져올 수 있습니다.</p><p class="en">A personal summit collection, with GPX import from other apps.</p></div>
+      <div class="card"><h3>공유 카드 · 공유 영상</h3><p>사진이나 영상 위에 루트와 기록을 얹어 인스타그램 스토리로 공유합니다.</p><p class="en">Share cards and videos with your route and stats.</p></div>
+      <div class="card"><h3>일출·일몰과 하산 알림</h3><p>산마다 오늘의 일출·일몰 시각을 보여주고, 해 지기 전에 하산하도록 알려 줍니다.</p><p class="en">Sunrise/sunset per summit and a timely descent reminder.</p></div>
+      <div class="card"><h3>안전한 혼산</h3><p>비상연락처에게 실시간 위치를 공유할 수 있습니다. 위치는 산행 중에만 사용합니다.</p><p class="en">Live location sharing with emergency contacts while hiking.</p></div>
+    </div>
+    <div class="shots">
+      <img src="img/shot-share.jpg" alt="공유 영상 화면">
+      <img src="img/shot-mountain.jpg" alt="산 상세와 일출·일몰 화면">
+      <img src="img/shot-import.jpg" alt="다른 앱 기록 가져오기 화면">
+    </div>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/kr/app/id6789006368">App Store에서 받기</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mountainapp.app">Google Play에서 받기</a>
+    </div>
+  </section>
 
+  <section id="about">
+    <h2>회사 소개</h2>
+    <p class="h2en">About Duru Labs</p>
+    <p>두루랩스는 "산을 두루 다니는 사람들"을 위한 소프트웨어를 만듭니다. 혼자 오르든 함께 오르든, 산에서 보낸 시간이 정확하게 남고 의미 있게 쌓이도록 돕는 것이 목표입니다. 루밋은 오프라인 산속에서도 동작하도록 설계했고, 위치 정보는 사용자가 산행을 시작한 동안에만 사용합니다.</p>
+    <p class="lead en" style="font-size:15px">Duru Labs makes software for people who love the mountains. Our first product, Rumit, is designed to work offline in the backcountry and only uses location while a hike is being recorded.</p>
+    <dl class="info" style="margin-top:28px">
+      <dt>상호 / Company</dt><dd>두루랩스 (Duru Labs)</dd>
+      <dt>D-U-N-S</dt><dd>696516013</dd>
+      <dt>웹사이트 / Web</dt><dd>https://durulabs.co.kr</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>문의</h2>
+    <p class="h2en">Contact</p>
+    <p>서비스 이용, 제휴, 개인정보 관련 문의는 아래 메일로 보내 주세요.<br>For support, partnership, or privacy inquiries, please email us.</p>
+    <p style="font-size:18px;font-weight:600"><a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a></p>
+    <p><a href="support.html">고객지원 / Support</a> · <a href="privacy.html">개인정보 처리방침 / Privacy Policy</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">개인정보 처리방침</a><a href="support.html">고객지원</a><a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a>
+    <p style="margin:14px 0 0">&copy; 2026 Duru Labs. All rights reserved.</p>
+  </div>
+</footer>
 </body>
 </html>
