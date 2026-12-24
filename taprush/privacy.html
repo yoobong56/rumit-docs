@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root{color-scheme:light dark}
+  body{max-width:760px;margin:0 auto;padding:32px 20px 80px;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;color:#1c1c1e;background:#fff;word-break:keep-all}
+  @media (prefers-color-scheme:dark){body{color:#e8e8ea;background:#111}}
+  h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px}
+  .meta{color:#8a8a8e;font-size:14px}hr{border:0;border-top:1px solid #ccc;margin:56px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{border:1px solid #d8d8dc;padding:8px 10px;text-align:left;vertical-align:top}
+  a{color:#d9772b}
+  ol{padding-left:22px}ol li{margin:4px 0}
+</style>
+<title>탭러시(TapRush) 개인정보 처리방침 / Privacy Policy</title>
+</head>
+<body>
+<h1>개인정보 처리방침</h1>
+<p class="meta">탭러시(TapRush) · 두루랩스(Duru Labs) · 시행일 2026년 12월 24일 · <a href="#en">English below</a></p>
+
+<p>탭러시는 격자에 흩어진 타일을 정해진 순서대로 빠르게 누르는 기록 게임입니다.
+회원가입 절차가 없고, 개발자는 이름·생년월일·이메일·전화번호·주소·결제수단·연락처·사진·정밀 위치 같은
+개인정보를 <strong>일절 수집하지 않습니다.</strong></p>
+
+<h2>1. 서버에 저장되는 정보 (온라인 랭킹을 이용할 때)</h2>
+<table>
+<tr><th>항목</th><th>내용</th><th>목적</th></tr>
+<tr><td>익명 계정 식별자</td><td>Firebase Anonymous Auth가 자동으로 만드는 임의의 문자열(UID). 이용자를 특정할 수 있는 정보와 연결되지 않습니다.</td><td>랭킹 기록을 본인 것으로 유지, 닉네임 중복 방지</td></tr>
+<tr><td>닉네임</td><td>이용자가 직접 입력한 2~10자의 문자열</td><td>랭킹 표시</td></tr>
+<tr><td>게임 기록</td><td>최고 기록(밀리초), 실수 횟수, 기록 갱신 시각, 앱 버전</td><td>랭킹 산출</td></tr>
+<tr><td>광고 제거 구매 여부</td><td>참/거짓 값</td><td>구매 복원</td></tr>
+</table>
+<p><strong>닉네임에 실명·연락처·이메일을 넣지 마세요.</strong> 닉네임은 랭킹에서 다른 이용자에게 공개됩니다.</p>
+
+<h2>2. 기기 안에만 저장되는 정보</h2>
+<p>설정값(소리·진동·오답 처리 방식), 로컬 최고 기록, 마지막으로 고른 모드와 칸 수, 누적 플레이 횟수,
+마지막 전면광고 노출 시각, 기록을 공유할 때 임시로 만드는 이미지 파일은
+<strong>이용자 기기 안에만</strong> 저장되며 서버로 전송되지 않습니다. 앱을 삭제하면 함께 지워집니다.</p>
+
+<h2>3. 광고 (Google AdMob)</h2>
+<p>앱은 무료 운영을 위해 Google AdMob 광고(홈 화면 배너, 판 사이 전면 광고)를 보여 줍니다.
+광고를 보여 주고 성과를 측정하기 위해 Google이 광고 식별자(iOS의 IDFA, Android의 광고 ID), 기기 및 앱 정보,
+IP 주소로 추정한 대략적 위치, 광고 노출·클릭 기록을 수집할 수 있습니다. 자세한 내용은
+<a href="https://policies.google.com/technologies/partner-sites">Google의 정보 사용 방식</a>과
+<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+<h2>4. 인앱 결제</h2>
+<p>광고 제거 구매는 Apple App Store 또는 Google Play가 처리합니다. 개발자는 결제 수단 정보를 받지 않으며,
+구매 여부(참/거짓)만 전달받습니다.</p>
+
+<h2>5. 처리 위탁과 국외 이전</h2>
+<table>
+<tr><th>수탁자</th><th>위탁 업무</th><th>위탁 항목</th></tr>
+<tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>익명 계정 발급, 랭킹 데이터 저장</td><td>익명 UID, 닉네임, 게임 기록</td></tr>
+<tr><td>Google LLC (Google AdMob)</td><td>광고 노출 및 측정</td><td>광고 식별자, 기기 정보, IP 주소</td></tr>
+</table>
+<p><strong>랭킹 데이터는 국내에 저장됩니다.</strong> Google Cloud Firestore의 서울 리전(asia-northeast3)을 사용합니다.
+다만 <strong>광고 관련 정보는 미국의 Google LLC로 이전</strong>되며, 광고가 노출되는 시점에 네트워크를 통해 자동 전송됩니다.
+보유·이용 기간은 Google의 광고 데이터 보관 정책을 따릅니다. 이용자는 아래 7항의 방법으로 맞춤 광고를 거부할 수 있습니다.</p>
+
+<h2>6. 데이터 삭제 — 앱 안에서 바로 할 수 있습니다</h2>
+<p>탭러시(TapRush)에 저장된 내 데이터는 <strong>앱 안에서 직접, 즉시</strong> 지울 수 있습니다.
+별도의 요청이나 본인 확인이 필요하지 않습니다.</p>
+<ol>
+<li>앱을 엽니다.</li>
+<li>홈 화면 오른쪽 위의 <strong>설정</strong>(톱니바퀴)을 누릅니다.</li>
+<li>화면 아래쪽의 <strong>내 데이터 삭제</strong>를 누릅니다.</li>
+<li>확인 창에서 <strong>삭제</strong>를 누릅니다.</li>
+</ol>
+<p><strong>삭제되는 것</strong> — 서버에 저장된 닉네임, 랭킹에 올라간 기록, 익명 계정 식별자(UID),
+기기에 저장된 최고 기록과 업로드 대기 중인 기록. 익명 계정은 그 자리에서 버려지고 새 계정이 발급됩니다.
+서버와 기기 양쪽에서 즉시 지워지며, 추가 보관 기간은 없습니다.</p>
+<p><strong>남는 것</strong> — 소리·진동 같은 앱 설정값, 그리고 광고 제거 구매 기록.
+구매는 Apple·Google 스토어와의 거래 기록이라 개인정보 삭제 대상이 아니며, 지우면 이미 결제한 권리를 잃게 됩니다.</p>
+<p>앱을 삭제하면 기기에 저장된 정보는 사라지지만 <strong>서버의 랭킹 기록은 남습니다.</strong>
+삭제를 원하시면 <strong>앱을 지우기 전에</strong> 위 절차를 밟아 주세요.
+이미 앱을 지우셨거나 위 방법을 쓸 수 없다면
+<a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a>로 요청해 주시면 확인 후 삭제해 드립니다.</p>
+
+<h2>7. 그 밖의 이용자 권리</h2>
+<p>닉네임은 앱 내 [설정 → 닉네임]에서 언제든 바꿀 수 있습니다.
+맞춤 광고를 끄려면 iOS는 [설정 → 개인정보 보호 및 보안 → 추적]에서 앱의 추적 권한을 끄고,
+Android는 [설정 → Google → 광고]에서 광고 ID를 재설정하거나 삭제하면 됩니다.</p>
+
+<h2>8. 보유 기간</h2>
+<p>서버에 저장된 닉네임과 게임 기록은 <strong>이용자가 삭제할 때까지</strong> 보유합니다.
+기기에 저장된 정보는 앱을 삭제하면 즉시 소멸합니다.
+부정한 기록(비정상적으로 빠른 기록 등)으로 확인된 데이터는 개발자가 즉시 삭제할 수 있습니다.</p>
+
+<h2>9. 아동</h2>
+<p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알고서 수집하지 않습니다.</p>
+
+<h2>10. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a><br>
+방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+
+<hr>
+<h1 id="en">Privacy Policy</h1>
+<p class="meta">TapRush · Duru Labs · Effective December 24, 2026</p>
+
+<p>TapRush is a speed game about tapping scattered tiles in order. There are no accounts to sign up for,
+and the developer does not collect your name, date of birth, email, phone number, address, payment details,
+contacts, photos or precise location.</p>
+
+<h2>1. Data stored on the server (when you use online ranking)</h2>
+<table>
+<tr><th>Item</th><th>What it is</th><th>Why</th></tr>
+<tr><td>Anonymous account identifier</td><td>A random string (UID) generated by Firebase Anonymous Auth. It is not linked to anything that identifies you.</td><td>Keeping your ranking entry yours; preventing duplicate nicknames</td></tr>
+<tr><td>Nickname</td><td>A 2–10 character string you type in</td><td>Shown on the leaderboard</td></tr>
+<tr><td>Game records</td><td>Best time in milliseconds, mistake count, when the record was set, app version</td><td>Ranking</td></tr>
+<tr><td>Ad-removal purchase</td><td>A true/false value</td><td>Restoring your purchase</td></tr>
+</table>
+<p><strong>Do not put your real name, contact details or email in your nickname.</strong> Nicknames are shown publicly on the leaderboard.</p>
+
+<h2>2. Data stored only on your device</h2>
+<p>Settings (sound, haptics, how mistakes are handled), local best times, your last chosen mode and grid size,
+play count, the time the last full-screen ad was shown, and the temporary image created when you share a
+record are stored <strong>only on your device</strong> and are never sent to a server. They are deleted when you delete the app.</p>
+
+<h2>3. Advertising (Google AdMob)</h2>
+<p>The app shows Google AdMob ads (a banner on the home screen and full-screen ads between rounds) so it can stay free.
+To serve and measure ads, Google may collect advertising identifiers (IDFA on iOS, Advertising ID on Android),
+device and app information, approximate location derived from IP address, and ad views and clicks. See
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>4. In-app purchase</h2>
+<p>The ad-removal purchase is processed by the Apple App Store or Google Play. The developer never receives your
+payment details — only whether the purchase was made.</p>
+
+<h2>5. Processors and international transfer</h2>
+<p>Google LLC processes data on our behalf: Firebase Authentication and Cloud Firestore store the anonymous UID,
+nickname and game records; Google AdMob handles ad serving and measurement using advertising identifiers,
+device information and IP address.</p>
+<p><strong>Ranking data is stored in South Korea</strong>, in the Seoul region (asia-northeast3) of Google Cloud Firestore.
+<strong>Advertising data is transferred to Google LLC in the United States</strong>, sent automatically over the network when an ad is shown,
+and retained according to Google's ad data retention policy. You can opt out of personalised ads using the steps in section 7.</p>
+
+<h2>6. Deleting your data — you can do it inside the app</h2>
+<p>You can delete the data TapRush holds about you <strong>directly in the app, immediately</strong>. No request or identity check is needed.</p>
+<ol>
+<li>Open the app.</li>
+<li>Tap <strong>Settings</strong> (the gear icon, top right of the home screen).</li>
+<li>Tap <strong>Delete my data</strong>, near the bottom.</li>
+<li>Tap <strong>Delete</strong> in the confirmation dialog.</li>
+</ol>
+<p><strong>What is deleted</strong> — your nickname on the server, your leaderboard entries, your anonymous account
+identifier (UID), and the best times and pending uploads stored on your device. The anonymous account itself is
+discarded and a new one is issued. Deletion happens immediately on both the server and the device; nothing is retained afterwards.</p>
+<p><strong>What is kept</strong> — app settings such as sound and haptics, and your ad-removal purchase.
+The purchase is a transaction record with Apple or Google rather than personal data, and erasing it would take away
+something you paid for.</p>
+<p>Deleting the app removes what is on your device, but <strong>your leaderboard entries stay on the server</strong>.
+If you want them gone, use the steps above <strong>before</strong> you uninstall. If you have already uninstalled,
+or cannot use the in-app option, email <a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a> and we will delete them for you.</p>
+
+<h2>7. Your other choices</h2>
+<p>You can change your nickname any time in Settings → Nickname. To turn off personalised ads, on iOS go to
+Settings → Privacy &amp; Security → Tracking and turn off tracking for the app; on Android go to
+Settings → Google → Ads and reset or delete your advertising ID.</p>
+
+<h2>8. Retention</h2>
+<p>Nicknames and game records on the server are kept <strong>until you delete them</strong>.
+Data on your device is gone as soon as you delete the app. Records found to be fraudulent
+(impossibly fast times, for example) may be deleted by the developer at any time.</p>
+
+<h2>9. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their personal information.</p>
+
+<h2>10. Contact</h2>
+<p><a href="mailto:contact@durulabs.co.kr">contact@durulabs.co.kr</a>. Changes to this policy will be posted on this page with a new effective date.</p>
+</body>
+</html>
